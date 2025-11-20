@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flux Portfolio Evaluation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@700&family=Ovo&family=Passion+One&family=Poltawski+Nowy&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="frame">
+        <header class="top-bar">
+            <div class="top-bar__branding">
+                <div class="logo-chip">KLN</div>
+                <p class="platform-title">AUTOMATED ASSIGNMENT GRADING PLATFORM</p>
+            </div>
+            <div class="top-bar__actions">
+                <button class="chip chip--crimson">Portfolio List</button>
+                <button class="chip chip--royal">Login</button>
+                <button class="chip chip--crimson">Gradings</button>
+                <button class="chip chip--crimson">Rubrics</button>
+            </div>
+        </header>
+
+        <section class="grade-board">
+            <h1 class="grade-board__title">
+                PORTFOLIO ASSESSMENT RESULTS - DETAILED EVALUATION:
+            </h1>
+            <div class="grade-board__grid">
+                <div class="final-card">
+                    <div class="final-card__label">Finale Grading</div>
+                    <div class="final-card__score">
+                        <span class="final-card__grade">B</span>
+                        <span class="final-card__value">65/100</span>
+                    </div>
+                </div>
+                <p class="grade-board__summary">
+                    This portfolio demonstrates strong engagement, especially in teamwork and leadership,
+                    with impressive personal background and resilience. Strengths include detailed teamwork
+                    reflection and rich self-introduction. However, the moral dilemma reflection,
+                    discussion/future planning, and professionalism evidence are underdeveloped. Academic
+                    polish (grammar, referencing) is also needed. Overall, this is a satisfactory portfolio
+                    showing good engagement but with clear areas for improvement.
+                </p>
+            </div>
+        </section>
+
+        <section class="rubric-table">
+            <article class="rubric-row">
+                <header class="rubric-row__head">
+                    <h2>Overall Presentation and Organization</h2>
+                    <div class="score-pill">Score: 2/4 (Weighted: 8/16)</div>
+                </header>
+                <div class="rubric-row__content">
+                    <div class="rubric-row__col">
+                        <span class="label">Justification</span>
+                        <p>
+                            Portfolio is complete with required sections, but language is often informal, with
+                            noticeable grammar errors. Some sections (e.g., discussion) are less focused and
+                            references are minimal. Organization is adequate but lacks polish.
+                        </p>
+                    </div>
+                    <div class="rubric-row__col">
+                        <span class="label">Feedback</span>
+                        <p>
+                            Ensure academic tone and clarity in writing. Use consistent referencing
+                            (APA/Vancouver) and refine structure for professional presentation.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="rubric-row">
+                <header class="rubric-row__head">
+                    <h2>Self-Introduction</h2>
+                    <div class="score-pill">Score: 3/4 (Weighted: 9/12)</div>
+                </header>
+                <div class="rubric-row__content">
+                    <div class="rubric-row__col">
+                        <span class="label">Justification</span>
+                        <p>
+                            Provides detailed personal, academic, and extracurricular background, including
+                            goals (lecturer, model). Gives a strong picture of personal resilience and
+                            motivation. However, goals could be framed more clearly in relation to medicine.
+                        </p>
+                    </div>
+                    <div class="rubric-row__col">
+                        <span class="label">Feedback</span>
+                        <p>
+                            Rich self-introduction with strong narrative. To improve, link personal qualities
+                            and experiences more explicitly to your future role as a medical professional.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="rubric-row">
+                <header class="rubric-row__head">
+                    <h2>Reflection on Moral Dilemma</h2>
+                    <div class="score-pill">2/4 (Weighted: 8/16)</div>
+                </header>
+                <div class="rubric-row__content">
+                    <div class="rubric-row__col">
+                        <span class="label">Justification</span>
+                        <p>
+                            Portfolio is complete with required sections, but language is often informal, with
+                            noticeable grammar errors. Some sections (e.g., discussion) are less focused and
+                            references are minimal. Organization is adequate but lacks polish.
+                        </p>
+                    </div>
+                    <div class="rubric-row__col">
+                        <span class="label">Feedback</span>
+                        <p>
+                            Ensure academic tone and clarity in writing. Use consistent referencing
+                            (APA/Vancouver) and refine structure for professional presentation.
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="control-board">
+            <div class="control-grid">
+                <div class="control-card">
+                    <span class="control-card__title">Portfolio List</span>
+                    <button class="chip chip--ghost">Select the Portfolio</button>
+                </div>
+                <div class="control-card">
+                    <span class="control-card__title">Assign the Rubric</span>
+                    <button class="chip chip--ghost">Select the Rubric</button>
+                </div>
+                <div class="control-card">
+                    <span class="control-card__title">Assign the Assignment</span>
+                    <button class="chip chip--ghost">Select the Assignment</button>
+                </div>
+            </div>
+
+            <div class="control-actions">
+                <button class="chip chip--wide chip--ghost">Select the Batch</button>
+                <button class="chip chip--cta">Grade The Portfolio</button>
+            </div>
+
+            <div class="status-row">
+                <span>Approved</span>
+                <span>Not Approved</span>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

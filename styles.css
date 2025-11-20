@@ -1,0 +1,351 @@
+:root {
+  --bg-top: rgba(59, 56, 52, 1);
+  --bg-bottom: rgba(161, 153, 142, 1);
+  --card-surface: #2f2828;
+  --card-border: rgba(255, 255, 255, 0.12);
+  --text-light: #ffffff;
+  --text-ghost: #fff9f9;
+  --accent-green: linear-gradient(
+    90deg,
+    rgba(32, 63, 21, 1) 34%,
+    rgba(55, 83, 44, 1) 66%,
+    rgba(14, 110, 40, 1) 85%
+  );
+  --accent-crimson: linear-gradient(
+    90deg,
+    rgba(100, 12, 13, 1) 53%,
+    rgba(202, 24, 26, 1) 100%
+  );
+  --accent-royal: linear-gradient(
+    90deg,
+    rgba(12, 33, 100, 1) 50%,
+    rgba(89, 24, 202, 1) 100%
+  );
+  --accent-gold: linear-gradient(
+    90deg,
+    rgba(34, 101, 10, 1) 53%,
+    rgba(24, 202, 166, 1) 100%
+  );
+  --shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--bg-top) 80%, var(--bg-bottom) 100%);
+  font-family: 'Roboto', sans-serif;
+  color: var(--text-light);
+}
+
+.frame {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 56px 32px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.top-bar__branding {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-chip {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  background: var(--accent-crimson);
+  display: grid;
+  place-items: center;
+  font-family: 'Passion One', cursive;
+  font-size: 32px;
+  letter-spacing: 0.1em;
+  box-shadow: var(--shadow);
+}
+
+.platform-title {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}
+
+.top-bar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chip {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 32px;
+  font-family: 'Ovo', serif;
+  font-size: 18px;
+  color: var(--text-ghost);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+.chip:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.7);
+  outline-offset: 4px;
+}
+
+.chip--crimson {
+  background: var(--accent-crimson);
+}
+
+.chip--royal {
+  background: var(--accent-royal);
+}
+
+.chip--ghost {
+  background: #fff9f9;
+  color: #2f2828;
+}
+
+.chip--wide {
+  min-width: 280px;
+  font-family: 'Passion One', cursive;
+  letter-spacing: 0.08em;
+}
+
+.chip--cta {
+  background: var(--accent-crimson);
+  font-family: 'Passion One', cursive;
+  letter-spacing: 0.08em;
+}
+
+.grade-board {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.grade-board__title {
+  margin: 0;
+  font-family: 'Passion One', cursive;
+  font-size: clamp(32px, 4vw, 64px);
+  letter-spacing: 0.04em;
+}
+
+.grade-board__grid {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: minmax(260px, 320px) 1fr;
+}
+
+.final-card {
+  border-radius: 32px;
+  background: var(--accent-gold);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #10210b;
+  font-family: 'Poltawski Nowy', serif;
+  box-shadow: var(--shadow);
+}
+
+.final-card__label {
+  font-size: 24px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.final-card__score {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.final-card__grade {
+  font-size: 64px;
+}
+
+.final-card__value {
+  font-size: 32px;
+}
+
+.grade-board__summary {
+  margin: 0;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 32px;
+  padding: 28px 32px;
+  line-height: 1.5;
+  font-size: 20px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.rubric-table {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.rubric-row {
+  background: var(--card-surface);
+  border-radius: 32px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--card-border);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rubric-row__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.rubric-row__head h2 {
+  margin: 0;
+  font-family: 'Passion One', cursive;
+  font-size: 40px;
+  letter-spacing: 0.04em;
+}
+
+.score-pill {
+  border-radius: 16px;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  font-family: 'Poltawski Nowy', serif;
+  font-size: 22px;
+}
+
+.rubric-row__content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.rubric-row__col {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 24px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.label {
+  font-family: 'Passion One', cursive;
+  letter-spacing: 0.05em;
+  font-size: 22px;
+}
+
+.rubric-row__col p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.control-board {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 40px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  box-shadow: var(--shadow);
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.control-card {
+  background: rgba(18, 18, 18, 0.65);
+  border-radius: 24px;
+  padding: 20px;
+  border: 1px solid var(--card-border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.control-card__title {
+  font-family: 'Passion One', cursive;
+  font-size: 24px;
+}
+
+.control-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.chip--cta {
+  background: var(--accent-crimson);
+  color: var(--text-ghost);
+}
+
+.status-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  font-family: 'Poltawski Nowy', serif;
+  font-size: 22px;
+}
+
+@media (max-width: 900px) {
+  .grade-board__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .frame {
+    padding: 40px 20px 80px;
+  }
+
+  .top-bar__branding {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .top-bar__actions,
+  .control-actions {
+    justify-content: center;
+  }
+
+  .grade-board__title {
+    text-align: center;
+  }
+
+  .status-row {
+    justify-content: center;
+  }
+}
+
